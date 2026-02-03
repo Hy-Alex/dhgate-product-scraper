@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Output data
+*.csv
+
+# Playwright
+.playwright/
+trace.zip
+
+# OS
+.DS_Store
+Thumbs.db
